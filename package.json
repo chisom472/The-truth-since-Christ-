@@ -1,0 +1,33 @@
+{
+  "name": "the-truth-since-christ",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Truth Since Christ — a Christian blog and CMS sharing Jesus Christ and the Bible with Muslims.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "prisma generate && next build",
+    "build:deploy": "prisma generate && prisma db push --skip-generate && next build",
+    "vercel-build": "prisma generate && prisma db push --skip-generate && next build",
+    "start": "next start",
+    "postinstall": "prisma generate",
+    "db:push": "prisma db push"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.0.0",
+    "@vercel/blob": "^1.0.0",
+    "bcryptjs": "^2.4.3",
+    "jose": "^5.9.0",
+    "marked": "^15.0.0",
+    "next": "^15.5.7",
+    "nodemailer": "^6.9.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "sanitize-html": "^2.13.0"
+  },
+  "devDependencies": {
+    "prisma": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
